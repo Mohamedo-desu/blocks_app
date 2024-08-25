@@ -22,6 +22,6 @@ The "Move Square Blocks" app allows users to interactively drag and move two squ
 1. **Clone the Repository**
 
    ```bash
-   git clone https://github.com/Mohamedo-desu/blocks_client_app.git
+   git clone https://github.com/Mohamedo-desu/blocks_app.git
    cd blocks_client_app
    ```
